@@ -1,12 +1,15 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-10-02T23:26:55Z",
     "model": "claude-opus-5-5",
-    "prompt_version": "create-interpretation-ancestors-v1",
-    "source_commit": "a4271ca",
+    "prompt_version": "interpretation-ancestors-v1",
+    "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book I Prologue (kzz7yh-d1e109), Book I d.37 (kzz7yh-d1e2449) and Book II d.44 (kzz7yh-d1e3298) only; higher levels (liber, work) not generated."
+    "scope": "Ancestor entries for Book I Prologue (kzz7yh-d1e109), Book I d.37 (kzz7yh-d1e2449) and Book II d.44 (kzz7yh-d1e3298) only; higher levels (liber, work) not generated.",
+    "source_structure": "/scta-projectfiles/kzz7yh.xml",
+    "structure_commit": "316f837ff1df0f958188d8ed2805c813a9035106"
   },
   "kzz7yh-d1e109": {
     "summary": "Richard of Middleton's Prologue to Book I covers all three of its items: the Praeambulum, Article 1 and the Circa litteram. Its core is Article 1, a nine-question treatise on the nature of theology. Theology is necessary because humanity's final end, the beatifying vision and enjoyment of God, is knowable only by revelation. It is a science subalternated to the knowledge of God and the blessed, with the articles of faith as principles. It is one science because everything in it is referred to God, its subject. It is more practical than speculative, with praxis extended to the will's love of God as the supreme good. It is the noblest and most certain science, wisdom itself, with other disciplines as its handmaids. The Sentences are an ordered collection of questions in service of Scripture, whose argumentative mode they imitate imperfectly. Around this, the Praeambulum reads Lombard's own prologue as a rhetorical exordium making the reader attentive, docile and benevolent. The Circa litteram glosses its wording, defending commentary as making explicit what Scripture implicitly contains and explaining how truth can be hated only per accidens.",
@@ -27,7 +30,7 @@
       "four senses of Scripture"
     ],
     "_metadata": {
-      "level": "prologus",
+      "level": "prologue",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "kzz7yh-a00504",
@@ -37,9 +40,9 @@
       "partial": false,
       "coverage": "3 of 3 direct children have interpretations",
       "model": "claude-opus-5-5",
-      "prompt_version": "create-interpretation-ancestors-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-02T23:26:55Z",
-      "source_commit": "a4271ca",
+      "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
       "source_structure": "scta-projectfiles/kzz7yh.xml"
     }
   },
@@ -63,7 +66,7 @@
       "Condemnation of 1277"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "kzz7yh-a77141",
@@ -75,9 +78,9 @@
       "partial": false,
       "coverage": "5 of 5 direct children have interpretations",
       "model": "claude-opus-5-5",
-      "prompt_version": "create-interpretation-ancestors-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-02T23:26:55Z",
-      "source_commit": "a4271ca",
+      "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
       "source_structure": "scta-projectfiles/kzz7yh.xml"
     }
   },
@@ -101,7 +104,7 @@
       "plenitudo potestatis"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "kzz7yh-f123971",
@@ -113,9 +116,9 @@
       "partial": false,
       "coverage": "5 of 5 direct children have interpretations",
       "model": "claude-opus-5-5",
-      "prompt_version": "create-interpretation-ancestors-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-02T23:26:55Z",
-      "source_commit": "a4271ca",
+      "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
       "source_structure": "scta-projectfiles/kzz7yh.xml"
     }
   }
