@@ -1,0 +1,75 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T13:34:58Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7",
+    "generation_method": "hierarchical",
+    "source_file": "cod-ve09v3_kzz7yh-g63815.xml"
+  },
+  "kzz7yh-g63815": {
+    "summary": "Notes on phrases in Lombard's text of d. 25. Statements that the ancients were saved by faith in Christ are to be understood of implicit or explicit faith. Faith and hope do not precede charity when they are formed, or because all three are infused together, but unformed they can exist without it.",
+    "claims": [
+      "The ancients were saved by implicit or explicit faith in Christ.",
+      "Unformed faith and hope can exist without charity."
+    ],
+    "concepts": [
+      "explicit and implicit faith",
+      "faith before Christ",
+      "charity as mother of the virtues",
+      "formed and unformed faith"
+    ],
+    "_metadata": {
+      "level": "exposition",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-g63815-d1e103",
+        "kzz7yh-g63815-d1e142"
+      ]
+    }
+  },
+  "kzz7yh-g63815-d1e103": {
+    "summary": "Glosses phrases of Lombard's text through the distinction of implicit and explicit faith: the ancients believed that Christ would come in the flesh, lived by faith in the incarnation and were freed by faith in Christ, in one way or the other, and those who had a veiled faith believed implicitly what they did not know explicitly. The four things that some thought enough, Christ's birth, death, resurrection and coming in judgement, also imply the incarnation and the ascension. Cornelius came to works by faith, giving alms because of faith in the incarnation and hope of redemption. A line belonging to the previous item has strayed into the opening words.",
+    "claims": [
+      "The ancients were saved by implicit or explicit faith in Christ.",
+      "Belief in Christ's birth, death, resurrection and judgement includes the incarnation and the ascension."
+    ],
+    "concepts": [
+      "explicit and implicit faith",
+      "veiled faith",
+      "faith of Cornelius",
+      "faith and works"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g63815",
+        "kzz7yh-g62126-d1e591",
+        "kzz7yh-g63556-d1e328"
+      ]
+    }
+  },
+  "kzz7yh-g63815-d1e142": {
+    "summary": "Continues the glosses. 'We presume' means 'we hope'. Charity is mother of the virtues in that it forms them, though in this it is more like a father, from whom the formative power comes. That faith and hope do not precede charity in cause or time holds of formed faith and hope, or because the three are infused together; unformed, they can exist without charity.",
+    "claims": [
+      "Charity gives the virtues their form.",
+      "Faith, hope and charity are infused together, but unformed faith and hope can exist without charity."
+    ],
+    "concepts": [
+      "charity as mother of the virtues",
+      "charity as form of faith",
+      "formed and unformed faith",
+      "hope"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g63815-d1e103"
+      ]
+    }
+  }
+}

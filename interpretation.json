@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (d.44 only), Book III (dd.23 and 24 only) and the whole work. Book IV has no interpreted items.",
+    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (d.44 only), Book III (dd.23 to 25 only) and the whole work. Book IV has no interpreted items.",
     "source_structure": "/scta-projectfiles/kzz7yh.xml",
     "structure_commit": "316f837ff1df0f958188d8ed2805c813a9035106"
   },
@@ -209,12 +209,14 @@
     }
   },
   "kzz7yh-d1e101": {
-    "summary": "Partial summary of Book III, resting on only two of its 41 divisions, distinction 23 on the essence of faith and distinction 24 on its object. It says nothing of the Christological distinctions or, beyond general remarks, of the other virtues. In d. 23 faith is an infused habit of the intellect as freely movable by the will, a full virtue only when formed by charity, and simply more certain than science though not relative to us; persuasive reasons and miracles only dispose to it. In d. 24 the first truth is the sole formal object of faith, though created truths belong to its material object, and so nothing false can fall under faith. Science and faith about one truth are incompatible as acts but probably not as habits, and opinion is incompatible with faith in act.",
+    "summary": "Partial summary of Book III, resting on only three of its 41 divisions, distinctions 23 to 25 on the essence, the object and the sufficiency of faith. It says nothing of the Christological distinctions or, beyond general remarks, of the other virtues. In d. 23 faith is an infused habit of the intellect as freely movable by the will, a full virtue only when formed by charity, and simply more certain than science though not relative to us; persuasive reasons and miracles only dispose to it. In d. 24 the first truth is the sole formal object of faith, though created truths belong to its material object, and so nothing false can fall under faith. Science and faith about one truth are incompatible as acts but probably not as habits, and opinion is incompatible with faith in act. In d. 25 implicit faith in the mediator was always necessary after the Fall, explicit faith is owed in proportion to revelation, office and the reach of the Gospel, and faith is one in kind in all ages, growing only by explication.",
     "claims": [
       "Faith is an infused habit of the intellect as freely movable by the will (Book 3 d. 23).",
       "Faith is simply more certain than science, but not relative to us (Book 3 d. 23).",
       "The formal object of faith is the first truth alone (d. 24).",
-      "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24)."
+      "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24).",
+      "Implicit faith in the mediator was always necessary after the Fall, and explicit faith in proportion to revelation (Book 3 d. 25).",
+      "Faith is the same in kind before and after Christ and has grown by explication (Book 3 d. 25)."
     ],
     "concepts": [
       "essence of faith",
@@ -223,24 +225,28 @@
       "object of faith",
       "first truth",
       "faith and science",
-      "faith and opinion"
+      "faith and opinion",
+      "explicit and implicit faith",
+      "articles of faith",
+      "unity of faith"
     ],
     "_metadata": {
       "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "kzz7yh-d1e1730",
-        "kzz7yh-d1e1876"
+        "kzz7yh-d1e1876",
+        "kzz7yh-d1e1923"
       ],
       "partial": true,
-      "coverage": "2 of 41 direct children have interpretations",
+      "coverage": "3 of 41 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T13:15:04Z",
+      "generated_at": "2026-12-22T13:35:51Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   },
   "kzz7yh": {
-    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, d. 44 of Book II and dd. 23 and 24 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. Ruling power is from God, and obedience is bounded by legitimate authority. Faith is an infused habit of the intellect as moved by the will. It rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth.",
+    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, d. 44 of Book II and dd. 23 to 25 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. Ruling power is from God, and obedience is bounded by legitimate authority. Faith is an infused habit of the intellect as moved by the will. It rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth. At least implicit faith in the mediator was always necessary after the Fall, and explicit faith is owed in proportion to revelation and office.",
     "claims": [
       "Theology is a subalternated and chiefly practical science whose subject is God.",
       "God is in all things by essence, presence and power.",
@@ -248,7 +254,9 @@
       "The formal object of faith is the first truth alone.",
       "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24).",
       "Faith is an infused habit of the intellect as freely movable by the will (Book 3 d. 23).",
-      "Faith is simply more certain than science, but not relative to us (Book 3 d. 23)."
+      "Faith is simply more certain than science, but not relative to us (Book 3 d. 23).",
+      "Implicit faith in the mediator was always necessary after the Fall, and explicit faith in proportion to revelation (Book 3 d. 25).",
+      "Faith is the same in kind before and after Christ and has grown by explication (Book 3 d. 25)."
     ],
     "concepts": [
       "nature of theology",
@@ -257,7 +265,8 @@
       "object of faith",
       "faith and science",
       "infused faith",
-      "certitude of faith"
+      "certitude of faith",
+      "explicit and implicit faith"
     ],
     "_metadata": {
       "level": "work",
@@ -270,7 +279,7 @@
       "partial": true,
       "coverage": "3 of 4 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T13:15:04Z",
+      "generated_at": "2026-12-22T13:35:51Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   },
@@ -312,6 +321,44 @@
       ],
       "model": "claude-opus-5-6",
       "generated_at": "2026-12-22T13:15:04Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e1923": {
+    "summary": "Book III, distinction 25, on the sufficiency of faith, covers all eight items: the Praeambulum, six articles and the Circa litteram. Articles 1 and 2 define an article as a truth about God with its own difficulty for belief, count fourteen, and hold that the Apostles' Creed contains them all, with the truths of natural reason that precede them and the conclusions that follow contained by reduction. Articles 3 and 4 treat who must believe what. After the Fall everyone needed at least implicit faith in the mediator, by believing that God had provided a way of salvation. Explicit faith is owed in proportion to revelation, office and the reach of the Gospel: superiors must believe every article, ordinary Christians the Trinity and the chief mysteries of redemption, and those whom the Gospel has not reached only what was believed under the law of nature. Faith is one in kind in all ages, since it rests on the highest truth. Article 5 holds that it has grown by explication and become more certain in the community of believers. Article 6 distinguishes several species of unbelief.",
+    "claims": [
+      "There are fourteen articles, all contained in the Apostles' Creed.",
+      "Implicit faith in the mediator was always necessary after the Fall.",
+      "Explicit faith is owed in proportion to revelation, office and the reach of the Gospel.",
+      "Faith is the same in kind before and after Christ, because it rests on the highest truth.",
+      "Faith has grown by explication and not by new articles.",
+      "Unbelief has several species."
+    ],
+    "concepts": [
+      "sufficiency of faith",
+      "articles of faith",
+      "creeds",
+      "explicit and implicit faith",
+      "faith in the mediator",
+      "unity of faith",
+      "growth of faith",
+      "unbelief"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-g60848",
+        "kzz7yh-g61371",
+        "kzz7yh-g61808",
+        "kzz7yh-g62126",
+        "kzz7yh-g62783",
+        "kzz7yh-g63330",
+        "kzz7yh-g63556",
+        "kzz7yh-g63815"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:35:51Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   }
