@@ -1,0 +1,96 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T12:59:11Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7",
+    "generation_method": "hierarchical",
+    "source_file": "cod-ve09v3_kzz7yh-g59114.xml"
+  },
+  "kzz7yh-g59114": {
+    "summary": "Divides Lombard's text of d. 24, which moves from the essence of faith to its object, into three inquiries: whether past things seen, present things seen, and things known can be an object of faith.",
+    "claims": [
+      "Distinction 24 concerns the object of faith."
+    ],
+    "concepts": [
+      "division of the text",
+      "object of faith",
+      "things seen",
+      "faith and science"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-g59114-d1e106",
+        "kzz7yh-g59114-d1e396",
+        "kzz7yh-g59114-d1e401",
+        "kzz7yh-g59114-d1e406"
+      ]
+    }
+  },
+  "kzz7yh-g59114-d1e106": {
+    "summary": "Places d. 24 after d. 23: having settled the essence of faith, Lombard now settles its object or matter, in three parts.",
+    "claims": [
+      "Distinction 24 concerns the object or matter of faith, as distinction 23 concerned its essence."
+    ],
+    "concepts": [
+      "object of faith",
+      "division of the text"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59114"
+      ]
+    }
+  },
+  "kzz7yh-g59114-d1e396": {
+    "summary": "First part of Lombard's text: whether past things that were seen can be an object of faith.",
+    "claims": [],
+    "concepts": [
+      "object of faith",
+      "things seen"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59114-d1e106"
+      ]
+    }
+  },
+  "kzz7yh-g59114-d1e401": {
+    "summary": "Second part of Lombard's text: whether present things that are seen can be an object of faith.",
+    "claims": [],
+    "concepts": [
+      "object of faith",
+      "things seen"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59114-d1e106"
+      ]
+    }
+  },
+  "kzz7yh-g59114-d1e406": {
+    "summary": "Third part of Lombard's text: whether things known (scita) can be an object of faith.",
+    "claims": [],
+    "concepts": [
+      "object of faith",
+      "faith and science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59114-d1e106"
+      ]
+    }
+  }
+}

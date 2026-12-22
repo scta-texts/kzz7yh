@@ -1,0 +1,113 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T12:59:11Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7",
+    "generation_method": "hierarchical",
+    "source_file": "cod-ve09v3_kzz7yh-g60762.xml"
+  },
+  "kzz7yh-g60762": {
+    "summary": "Explains phrases of Lombard's text in d. 24. The vision of heaven is called faith only equivocally; faith's object is non-apparent with regard to the clear vision of God, not to every inner grasp; and credibles are of two kinds, the antecedents to the articles, which can be understood before they are believed, and the articles themselves, which are believed before they are understood and known without enigma only after this life.",
+    "claims": [
+      "The vision of heaven is faith only equivocally.",
+      "Antecedents to the articles can be understood before they are believed; the articles must be believed first.",
+      "Certain knowledge of the articles without enigma belongs to the next life."
+    ],
+    "concepts": [
+      "belief and understanding",
+      "antecedents to the articles of faith",
+      "articles of faith",
+      "beatific vision",
+      "non-apparent things"
+    ],
+    "_metadata": {
+      "level": "exposition",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-g60762-d1e103",
+        "kzz7yh-g60762-d1e127",
+        "kzz7yh-g60762-d1e136",
+        "kzz7yh-g60762-d1e147"
+      ]
+    }
+  },
+  "kzz7yh-g60762-d1e103": {
+    "summary": "Glosses three phrases of Lombard. The 'truth' built up in us on the foundation of faith is the open vision of what is now believed, which we shall have in the future. When Lombard speaks of passing from 'faith in words' to 'faith in things', he extends 'faith' to any assenting knowledge of truth, and the vision of heaven is called faith only equivocally. The third phrase, that faith concerns what is grasped in some way by inner sight, opens the next objection.",
+    "claims": [
+      "The vision of heaven can be called faith only equivocally.",
+      "'Truth' here means the open vision of what is now believed."
+    ],
+    "concepts": [
+      "beatific vision",
+      "equivocal senses of faith",
+      "faith as foundation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g60762"
+      ]
+    }
+  },
+  "kzz7yh-g60762-d1e127": {
+    "summary": "Objection to Lombard's phrase about inner sight: faith is of things not apparent, but what is seen is apparent, whether by outer or by inner sight.",
+    "claims": [
+      "What is seen by inner sight is apparent and so cannot be believed (objection)."
+    ],
+    "concepts": [
+      "non-apparent things",
+      "inner sight"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g60762-d1e103"
+      ]
+    }
+  },
+  "kzz7yh-g60762-d1e136": {
+    "summary": "Reply: faith is said to be of things not apparent with regard to the clear vision of God, which is not what Lombard means by inner sight.",
+    "claims": [
+      "The non-appearance proper to faith excludes the clear vision of God, not every inner grasp of what is believed."
+    ],
+    "concepts": [
+      "non-apparent things",
+      "clear vision of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g60762-d1e127"
+      ]
+    }
+  },
+  "kzz7yh-g60762-d1e147": {
+    "summary": "Glosses the saying that some things must be understood in order to be believed and others believed in order to be understood. Credibles not wholly above our natural knowledge are antecedents to the articles, and many people understand them before believing them, though faith does not require this. The articles themselves are simply above natural knowledge and are believed first, although one must first understand what the words mean. Certain knowledge of the articles, free from all enigma, is reached only after this life.",
+    "claims": [
+      "Some credibles are antecedents to the articles of faith and can be understood before they are believed.",
+      "The articles of faith exceed natural knowledge and are believed before they are understood.",
+      "Belief presupposes understanding what the words mean.",
+      "Knowledge of the articles free from all enigma is reached only after this life."
+    ],
+    "concepts": [
+      "antecedents to the articles of faith",
+      "articles of faith",
+      "belief and understanding",
+      "natural knowledge",
+      "enigma"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59427-d1e1135"
+      ]
+    }
+  }
+}

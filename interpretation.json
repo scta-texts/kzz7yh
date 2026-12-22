@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book I Prologue (kzz7yh-d1e109), Book I d.37 (kzz7yh-d1e2449) and Book II d.44 (kzz7yh-d1e3298) only; higher levels (liber, work) not generated.",
+    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (d.44 only), Book III (d.24 only) and the whole work. Book IV has no interpreted items.",
     "source_structure": "/scta-projectfiles/kzz7yh.xml",
     "structure_commit": "316f837ff1df0f958188d8ed2805c813a9035106"
   },
@@ -120,6 +120,148 @@
       "generated_at": "2026-10-02T23:26:55Z",
       "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
       "source_structure": "scta-projectfiles/kzz7yh.xml"
+    }
+  },
+  "kzz7yh-d1e1876": {
+    "summary": "Book III, distinction 24, on the object of faith, covers all three items: the Praeambulum, Article 1 and the Circa litteram. The Praeambulum places the distinction after d. 23 on the essence of faith and divides Lombard's text into inquiries about past things seen, present things seen, and things known. Article 1 answers six questions. The material object of faith includes created truths, but its formal object, the reason for believing, is the uncreated first truth alone, so that nothing false can fall under faith. The thing believed is incomplex but is believed in a complex way. What is seen cannot be believed insofar as it is seen, though the same thing can be believed in another respect. Science and faith about one truth cannot coexist in one intellect as acts, but probably can as habits, while opinion, which involves fear of the opposite, cannot coexist in act with faith; probable reasons help the believer but are not the ground of assent. The Circa litteram adds that the antecedents to the articles can be understood before they are believed, while the articles themselves are believed first and known without enigma only after this life.",
+    "claims": [
+      "The formal object of faith is the first truth alone; its material object includes created truths.",
+      "Nothing false can fall under faith.",
+      "What is seen, insofar as it is seen, cannot be believed.",
+      "Acts of science and faith about the same truth cannot coexist in one intellect, but the habits probably can.",
+      "Acts of opinion and faith about the same truth cannot coexist in one intellect.",
+      "God's existence and unity are demonstrable antecedents to the articles of faith."
+    ],
+    "concepts": [
+      "object of faith",
+      "material and formal object",
+      "first truth",
+      "faith and science",
+      "faith and opinion",
+      "act and habit",
+      "antecedents to the articles of faith"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-g59114",
+        "kzz7yh-g59427",
+        "kzz7yh-g60762"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:00:16Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e91": {
+    "summary": "Partial summary of Book I, resting on only two of its 50 divisions, the Prologue and distinction 37. It says nothing of the other distinctions. The Prologue presents theology as necessary, because the final end is knowable only by revelation, and as one science subalternated to the knowledge of God and the blessed, more practical than speculative and with God as its subject. Distinction 37 holds that God is in all things by essence, presence and power, with ubiquity proper to him through his immensity, and that angels are in place definitively and move successively through space.",
+    "claims": [
+      "Theology is a single, subalternated and chiefly practical science whose subject is God (Prologue).",
+      "God is in all things by essence, presence and power (d. 37).",
+      "Angels are in place definitively and not by operation alone (d. 37)."
+    ],
+    "concepts": [
+      "nature of theology",
+      "subalternation of sciences",
+      "divine omnipresence",
+      "immensity",
+      "angelic location"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-d1e109",
+        "kzz7yh-d1e2449"
+      ],
+      "partial": true,
+      "coverage": "2 of 50 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:00:16Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e96": {
+    "summary": "Partial summary of Book II, resting on only one of its 45 divisions, distinction 44. It says nothing of the other distinctions. Distinction 44 moves from the power to sin, a defectible power whose act God causes in its being but not in its deformity, to authority and obedience. All ruling power is from God in its essence, coercive dominion is a consequence of the Fall, and obedience is owed only within the limits of legitimate authority.",
+    "claims": [
+      "God causes the being of the sinful act but not its deformity (d. 44).",
+      "All ruling power is from God in its essence, and coercive dominion follows from the Fall (d. 44).",
+      "Obedience is owed only within the limits of legitimate authority (d. 44)."
+    ],
+    "concepts": [
+      "power to sin",
+      "political authority",
+      "dominion",
+      "obedience"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-d1e3298"
+      ],
+      "partial": true,
+      "coverage": "1 of 45 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:00:16Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e101": {
+    "summary": "Partial summary of Book III, resting on only one of its 41 divisions, distinction 24 on the object of faith. It says nothing of the Christological distinctions or the other virtues. In d. 24 the first truth is the sole formal object of faith, though created truths belong to its material object, and so nothing false can fall under faith. Science and faith about one truth are incompatible as acts but probably not as habits, and opinion is incompatible with faith in act.",
+    "claims": [
+      "The formal object of faith is the first truth alone (d. 24).",
+      "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24)."
+    ],
+    "concepts": [
+      "object of faith",
+      "first truth",
+      "faith and science",
+      "faith and opinion"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-d1e1876"
+      ],
+      "partial": true,
+      "coverage": "1 of 41 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:00:16Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh": {
+    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, d. 44 of Book II and d. 24 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. Ruling power is from God, and obedience is bounded by legitimate authority. Faith rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth.",
+    "claims": [
+      "Theology is a subalternated and chiefly practical science whose subject is God.",
+      "God is in all things by essence, presence and power.",
+      "Obedience is owed only within the limits of legitimate authority.",
+      "The formal object of faith is the first truth alone.",
+      "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24)."
+    ],
+    "concepts": [
+      "nature of theology",
+      "divine omnipresence",
+      "political authority",
+      "object of faith",
+      "faith and science"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-d1e91",
+        "kzz7yh-d1e96",
+        "kzz7yh-d1e101"
+      ],
+      "partial": true,
+      "coverage": "3 of 4 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:00:16Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   }
 }
