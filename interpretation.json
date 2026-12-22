@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (d.44 only), Book III (d.24 only) and the whole work. Book IV has no interpreted items.",
+    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (d.44 only), Book III (dd.23 and 24 only) and the whole work. Book IV has no interpreted items.",
     "source_structure": "/scta-projectfiles/kzz7yh.xml",
     "structure_commit": "316f837ff1df0f958188d8ed2805c813a9035106"
   },
@@ -209,12 +209,17 @@
     }
   },
   "kzz7yh-d1e101": {
-    "summary": "Partial summary of Book III, resting on only one of its 41 divisions, distinction 24 on the object of faith. It says nothing of the Christological distinctions or the other virtues. In d. 24 the first truth is the sole formal object of faith, though created truths belong to its material object, and so nothing false can fall under faith. Science and faith about one truth are incompatible as acts but probably not as habits, and opinion is incompatible with faith in act.",
+    "summary": "Partial summary of Book III, resting on only two of its 41 divisions, distinction 23 on the essence of faith and distinction 24 on its object. It says nothing of the Christological distinctions or, beyond general remarks, of the other virtues. In d. 23 faith is an infused habit of the intellect as freely movable by the will, a full virtue only when formed by charity, and simply more certain than science though not relative to us; persuasive reasons and miracles only dispose to it. In d. 24 the first truth is the sole formal object of faith, though created truths belong to its material object, and so nothing false can fall under faith. Science and faith about one truth are incompatible as acts but probably not as habits, and opinion is incompatible with faith in act.",
     "claims": [
+      "Faith is an infused habit of the intellect as freely movable by the will (Book 3 d. 23).",
+      "Faith is simply more certain than science, but not relative to us (Book 3 d. 23).",
       "The formal object of faith is the first truth alone (d. 24).",
       "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24)."
     ],
     "concepts": [
+      "essence of faith",
+      "infused faith",
+      "certitude of faith",
       "object of faith",
       "first truth",
       "faith and science",
@@ -224,30 +229,35 @@
       "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
+        "kzz7yh-d1e1730",
         "kzz7yh-d1e1876"
       ],
       "partial": true,
-      "coverage": "1 of 41 direct children have interpretations",
+      "coverage": "2 of 41 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T13:00:16Z",
+      "generated_at": "2026-12-22T13:15:04Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   },
   "kzz7yh": {
-    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, d. 44 of Book II and d. 24 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. Ruling power is from God, and obedience is bounded by legitimate authority. Faith rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth.",
+    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, d. 44 of Book II and dd. 23 and 24 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. Ruling power is from God, and obedience is bounded by legitimate authority. Faith is an infused habit of the intellect as moved by the will. It rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth.",
     "claims": [
       "Theology is a subalternated and chiefly practical science whose subject is God.",
       "God is in all things by essence, presence and power.",
       "Obedience is owed only within the limits of legitimate authority.",
       "The formal object of faith is the first truth alone.",
-      "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24)."
+      "Science and faith about the same truth cannot coexist as acts in one intellect, but probably can as habits (Book 3 d. 24).",
+      "Faith is an infused habit of the intellect as freely movable by the will (Book 3 d. 23).",
+      "Faith is simply more certain than science, but not relative to us (Book 3 d. 23)."
     ],
     "concepts": [
       "nature of theology",
       "divine omnipresence",
       "political authority",
       "object of faith",
-      "faith and science"
+      "faith and science",
+      "infused faith",
+      "certitude of faith"
     ],
     "_metadata": {
       "level": "work",
@@ -260,7 +270,48 @@
       "partial": true,
       "coverage": "3 of 4 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T13:00:16Z",
+      "generated_at": "2026-12-22T13:15:04Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e1730": {
+    "summary": "Book III, distinction 23, on the essence of faith, covers all ten items: the Praeambulum, eight articles and the Circa litteram. The first three articles prepare the ground: habits are qualities needed by powers that nature does not determine, and are known in this life only through their acts; virtues are of three really distinct kinds; and the theological virtues are needed because our end exceeds natural ability. Articles 4 to 6 define faith as a habit of the intellect, as freely movable by the will, that assents to everything it believes through one reason, the highest truth. It is a virtue in the full sense only when formed by charity, though the same infused habit can exist without it. Article 7 holds that faith is simply more certain than science, though less so relative to us, and that miracles and reasons dispose to belief but do not suffice for it; someone who believed all the articles on human grounds would not have faith. Article 8 compares faith with prophecy, rapture and miracles. The Circa litteram adds that no one can ordinarily be certain of having infused faith, since its act cannot be told apart from that of acquired belief.",
+    "claims": [
+      "Faith is a habit of the intellect as freely movable by the will.",
+      "The highest truth is the one formal reason for which faith believes everything.",
+      "Faith is a full virtue only when formed by charity, but is infused even when unformed.",
+      "Faith is simply more certain than science, but not relative to us.",
+      "Miracles and persuasive reasons dispose to faith but do not suffice for it.",
+      "By common law no one can be certain of having infused faith."
+    ],
+    "concepts": [
+      "essence of faith",
+      "habit",
+      "theological virtues",
+      "highest truth",
+      "formed and unformed faith",
+      "infused and acquired faith",
+      "certitude of faith",
+      "voluntariness of faith",
+      "faith and prophecy"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-g52124",
+        "kzz7yh-g52921",
+        "kzz7yh-g53721",
+        "kzz7yh-g54197",
+        "kzz7yh-g54888",
+        "kzz7yh-g55573",
+        "kzz7yh-g56253",
+        "kzz7yh-g56796",
+        "kzz7yh-g57404",
+        "kzz7yh-g59021"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-22T13:15:04Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   }

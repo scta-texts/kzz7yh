@@ -1,0 +1,100 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-22T13:13:46Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7",
+    "generation_method": "hierarchical",
+    "source_file": "cod-ve09v3_kzz7yh-g59021.xml"
+  },
+  "kzz7yh-g59021": {
+    "summary": "Notes on phrases in Lombard's text of d. 23. The most important concerns the certainty with which one holds one's own faith: this is certainty of the act of believing, not of its source. By common law no one can be certain of having infused faith, because its act cannot be told apart from that of acquired belief. Other notes explain that Christ had vision in place of faith, that a sinner can recite the creed without lying, and that charity causes faith as a virtue but not the habit.",
+    "claims": [
+      "By common law no one can be certain of having infused faith.",
+      "Charity causes faith as a virtue and not its habit.",
+      "Christ had vision and possession in place of faith and hope."
+    ],
+    "concepts": [
+      "knowledge of one's own faith",
+      "infused and acquired faith",
+      "creed",
+      "charity as form of faith",
+      "faith of Christ"
+    ],
+    "_metadata": {
+      "level": "exposition",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-g59021-d1e103",
+        "kzz7yh-g59021-d1e136",
+        "kzz7yh-g59021-d1e143"
+      ]
+    }
+  },
+  "kzz7yh-g59021-d1e103": {
+    "summary": "Glosses three phrases. Christ did not properly have faith or hope, but had clear vision and secure possession, which require a fuller grace. Charity is called the mother of all virtues, but each of several virtues can be called mother in its own way: faith conceives, charity forms, humility nourishes, patience guards and modesty trains. To believe in God is to love by believing.",
+    "claims": [
+      "Christ had clear vision and secure possession in place of faith and hope.",
+      "Faith conceives the virtues and charity gives them form.",
+      "To believe in God is to love by believing."
+    ],
+    "concepts": [
+      "faith of Christ",
+      "fullness of grace",
+      "charity as mother of the virtues",
+      "credere in Deum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59021"
+      ]
+    }
+  },
+  "kzz7yh-g59021-d1e136": {
+    "summary": "Objection: if so, a sinner who says 'I believe in God' lies and sins.",
+    "claims": [
+      "A sinner lies in reciting the creed (objection)."
+    ],
+    "concepts": [
+      "creed",
+      "lying",
+      "credere in Deum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59021-d1e103"
+      ]
+    }
+  },
+  "kzz7yh-g59021-d1e143": {
+    "summary": "Reply: a sinner does not lie in saying the creed in the person of one who is as they ought to be, or in reciting it to God's praise, but would if speaking for themself in the strict sense. Mediavilla then glosses further phrases. Love is called the work of faith because faith disposes to it. That faith is held 'with most certain knowledge' concerns the act of believing, which can come from infused faith or from acquired belief. By common law one cannot be certain of having infused faith, because the two acts are so alike that the intellect in this life cannot distinguish them, and we know habits only by acts. Charity is the cause of faith as a virtue, not of the habit.",
+    "claims": [
+      "A sinner can recite the creed without lying.",
+      "By common law no one can be certain of having infused faith.",
+      "The acts of infused faith and of acquired belief are too alike to be distinguished with certainty in this life.",
+      "Charity is the cause of faith as a virtue and not of the habit of faith."
+    ],
+    "concepts": [
+      "creed",
+      "knowledge of one's own faith",
+      "infused and acquired faith",
+      "knowledge of habits",
+      "charity as form of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "kzz7yh-g59021-d1e136",
+        "kzz7yh-g52921-Dd1e649",
+        "kzz7yh-g54888-d1e484"
+      ]
+    }
+  }
+}
