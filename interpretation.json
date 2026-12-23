@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (d.44 only), Book III (dd.23 to 25 only) and the whole work. Book IV has no interpreted items.",
+    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (dd.2 and 44 only), Book III (dd.23 to 25 only) and the whole work. Book IV has no interpreted items.",
     "source_structure": "/scta-projectfiles/kzz7yh.xml",
     "structure_commit": "316f837ff1df0f958188d8ed2805c813a9035106"
   },
@@ -183,28 +183,34 @@
     }
   },
   "kzz7yh-d1e96": {
-    "summary": "Partial summary of Book II, resting on only one of its 45 divisions, distinction 44. It says nothing of the other distinctions. Distinction 44 moves from the power to sin, a defectible power whose act God causes in its being but not in its deformity, to authority and obedience. All ruling power is from God in its essence, coercive dominion is a consequence of the Fall, and obedience is owed only within the limits of legitimate authority.",
+    "summary": "Partial summary of Book II, resting on only two of its 45 divisions, distinctions 2 and 44. It says nothing of the other distinctions. In distinction 2 the substantial being of angels is measured by the aevum, which more probably has no succession, and the angels are created together with the empyrean. Distinction 44 moves from the power to sin, a defectible power whose act God causes in its being but not in its deformity, to authority and obedience. All ruling power is from God in its essence, coercive dominion is a consequence of the Fall, and obedience is owed only within the limits of legitimate authority.",
     "claims": [
       "God causes the being of the sinful act but not its deformity (d. 44).",
       "All ruling power is from God in its essence, and coercive dominion follows from the Fall (d. 44).",
-      "Obedience is owed only within the limits of legitimate authority (d. 44)."
+      "Obedience is owed only within the limits of legitimate authority (d. 44).",
+      "The substantial being of angels is measured by the aevum, which more probably has no succession (d. 2).",
+      "The empyrean acts on the things below, even now (d. 2)."
     ],
     "concepts": [
       "power to sin",
       "political authority",
       "dominion",
-      "obedience"
+      "obedience",
+      "aevum",
+      "empyrean heaven",
+      "place as measure"
     ],
     "_metadata": {
       "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
+        "kzz7yh-d1e218",
         "kzz7yh-d1e3298"
       ],
       "partial": true,
-      "coverage": "1 of 45 direct children have interpretations",
+      "coverage": "2 of 45 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T13:00:16Z",
+      "generated_at": "2026-12-23T09:12:42Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   },
@@ -246,7 +252,7 @@
     }
   },
   "kzz7yh": {
-    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, d. 44 of Book II and dd. 23 to 25 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. Ruling power is from God, and obedience is bounded by legitimate authority. Faith is an infused habit of the intellect as moved by the will. It rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth. At least implicit faith in the mediator was always necessary after the Fall, and explicit faith is owed in proportion to revelation and office.",
+    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, dd. 2 and 44 of Book II and dd. 23 to 25 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. The being of angels is measured by the aevum, which more probably has no succession. Ruling power is from God, and obedience is bounded by legitimate authority. Faith is an infused habit of the intellect as moved by the will. It rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth. At least implicit faith in the mediator was always necessary after the Fall, and explicit faith is owed in proportion to revelation and office.",
     "claims": [
       "Theology is a subalternated and chiefly practical science whose subject is God.",
       "God is in all things by essence, presence and power.",
@@ -256,7 +262,8 @@
       "Faith is an infused habit of the intellect as freely movable by the will (Book 3 d. 23).",
       "Faith is simply more certain than science, but not relative to us (Book 3 d. 23).",
       "Implicit faith in the mediator was always necessary after the Fall, and explicit faith in proportion to revelation (Book 3 d. 25).",
-      "Faith is the same in kind before and after Christ and has grown by explication (Book 3 d. 25)."
+      "Faith is the same in kind before and after Christ and has grown by explication (Book 3 d. 25).",
+      "The substantial being of angels is measured by the aevum (Book 2 d. 2)."
     ],
     "concepts": [
       "nature of theology",
@@ -266,7 +273,10 @@
       "faith and science",
       "infused faith",
       "certitude of faith",
-      "explicit and implicit faith"
+      "explicit and implicit faith",
+      "aevum",
+      "empyrean heaven",
+      "place as measure"
     ],
     "_metadata": {
       "level": "work",
@@ -279,7 +289,7 @@
       "partial": true,
       "coverage": "3 of 4 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-22T13:35:51Z",
+      "generated_at": "2026-12-23T09:12:42Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   },
@@ -359,6 +369,36 @@
       ],
       "model": "claude-opus-5-6",
       "generated_at": "2026-12-22T13:35:51Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e218": {
+    "summary": "On the measure and place of the angels at their creation, in three articles. The substantial being of angels is measured by the aevum, which more probably has no succession and is one for all angels only in a qualified sense. It is set among other created measures, including place, with God as a measure beyond every genus. Angels were created together with the empyrean, a bodily, unmoved and starless heaven known by faith, which acts on the things below.",
+    "claims": [
+      "The substantial being of angels is in the aevum, not in time.",
+      "More probably there is no succession in the aevum.",
+      "Place is the extrinsic measure of substance that has part outside part.",
+      "The empyrean acts on the things below, even now."
+    ],
+    "concepts": [
+      "aevum",
+      "measure of angelic being",
+      "created measures",
+      "empyrean heaven",
+      "place as measure"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-f06321",
+        "kzz7yh-f06866",
+        "kzz7yh-f08211",
+        "kzz7yh-f08868",
+        "kzz7yh-f09333"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T09:12:42Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   }
