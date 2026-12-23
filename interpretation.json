@@ -7,7 +7,7 @@
     "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "a4271cadd5cea605215792cb96ab02099ffeb8cb",
     "generation_method": "hierarchical",
-    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (dd.2 and 44 only), Book III (dd.23 to 25 only) and the whole work. Book IV has no interpreted items.",
+    "scope": "Ancestor entries for Book I (Prologue and d.37 only), Book II (dd.2 and 44 only), Book III (dd.23 to 25 only), Book IV (d.13 only) and the whole work.",
     "source_structure": "/scta-projectfiles/kzz7yh.xml",
     "structure_commit": "316f837ff1df0f958188d8ed2805c813a9035106"
   },
@@ -252,7 +252,7 @@
     }
   },
   "kzz7yh": {
-    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, dd. 2 and 44 of Book II and dd. 23 to 25 of Book III. Book IV is not covered at all, and the coverage of the other books is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. The being of angels is measured by the aevum, which more probably has no succession. Ruling power is from God, and obedience is bounded by legitimate authority. Faith is an infused habit of the intellect as moved by the will. It rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth. At least implicit faith in the mediator was always necessary after the Fall, and explicit faith is owed in proportion to revelation and office.",
+    "summary": "Partial summary of Richard of Middleton's commentary on the Sentences, resting on only the Prologue and d. 37 of Book I, dd. 2 and 44 of Book II, dd. 23 to 25 of Book III and d. 13 of Book IV. The coverage of every book is a small fraction. In the parts covered, theology is a single, chiefly practical science subalternated to the knowledge of God and the blessed. God is present in all things by essence, presence and power. The being of angels is measured by the aevum, which more probably has no succession. Ruling power is from God, and obedience is bounded by legitimate authority. Faith is an infused habit of the intellect as moved by the will. It rests on the first truth as its formal object, cannot contain anything false, and is incompatible in act, though probably not in habit, with science of the same truth. At least implicit faith in the mediator was always necessary after the Fall, and explicit faith is owed in proportion to revelation and office. Every priest, even a heretic, can in fact consecrate the Eucharist, and heresy is a pertinacious corruption of Christ's teaching.",
     "claims": [
       "Theology is a subalternated and chiefly practical science whose subject is God.",
       "God is in all things by essence, presence and power.",
@@ -263,7 +263,9 @@
       "Faith is simply more certain than science, but not relative to us (Book 3 d. 23).",
       "Implicit faith in the mediator was always necessary after the Fall, and explicit faith in proportion to revelation (Book 3 d. 25).",
       "Faith is the same in kind before and after Christ and has grown by explication (Book 3 d. 25).",
-      "The substantial being of angels is measured by the aevum (Book 2 d. 2)."
+      "The substantial being of angels is measured by the aevum (Book 2 d. 2).",
+      "Every priest can in fact consecrate, though not every priest can by right. (Book 4 d. 13)",
+      "Heresy is a species of unbelief that requires pertinacity. (Book 4 d. 13)"
     ],
     "concepts": [
       "nature of theology",
@@ -276,7 +278,10 @@
       "explicit and implicit faith",
       "aevum",
       "empyrean heaven",
-      "place as measure"
+      "place as measure",
+      "power of consecrating",
+      "value of the Mass",
+      "heresy"
     ],
     "_metadata": {
       "level": "work",
@@ -284,12 +289,13 @@
       "input_ids": [
         "kzz7yh-d1e91",
         "kzz7yh-d1e96",
-        "kzz7yh-d1e101"
+        "kzz7yh-d1e101",
+        "kzz7yh-d1e106"
       ],
       "partial": true,
-      "coverage": "3 of 4 direct children have interpretations",
+      "coverage": "4 of 4 direct children have interpretations",
       "model": "claude-opus-5-6",
-      "generated_at": "2026-12-23T09:12:42Z",
+      "generated_at": "2026-12-23T09:18:19Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   },
@@ -399,6 +405,70 @@
       ],
       "model": "claude-opus-5-6",
       "generated_at": "2026-12-23T09:12:42Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e1321": {
+    "summary": "On who can consecrate, what celebrating Mass requires, and what heresy is. Against the view he ascribes to Lombard, Richard holds that every priest, even a heretic, can in fact consecrate, because the power rests on an indelible character, though many are forbidden to. The Mass is a memorial of the passion, representing its effects as they reach us; its principal power does not depend on the celebrant's goodness. Heresy is pertinacious corruption of Christ's teaching by one who professes him, and is the greatest sin because it is rooted in hatred of divine truth.",
+    "claims": [
+      "Every priest can in fact consecrate, though not every priest can by right.",
+      "The Mass of a bad priest equals a good priest's in principal power, but can be less good in secondary effects.",
+      "The Mass represents Christ's passion in respect of its effects on us.",
+      "Heresy is a species of unbelief that requires pertinacity.",
+      "Heresy is the greatest sin by its root in the affection, not by what is in the intellect."
+    ],
+    "concepts": [
+      "power of consecrating",
+      "sacramental character",
+      "value of the Mass",
+      "representation of the passion",
+      "heresy",
+      "pertinacity"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-k38755",
+        "kzz7yh-k39126",
+        "kzz7yh-k39865",
+        "kzz7yh-k40442",
+        "kzz7yh-k40784",
+        "kzz7yh-k41236",
+        "kzz7yh-k41705"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T09:18:19Z",
+      "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
+    }
+  },
+  "kzz7yh-d1e106": {
+    "summary": "Partial summary of Book IV, resting on distinction 13 alone; it says nothing of the other distinctions. Richard rests the power to consecrate on the indelible character of priesthood, so that even a heretical priest can in fact consecrate. The daily Mass represents the passion in its effects on us, and its principal power is the same whoever celebrates. Heresy is a pertinacious corruption of Christ's teaching, and its gravity lies in the affection.",
+    "claims": [
+      "Every priest can in fact consecrate, though not every priest can by right.",
+      "The Mass of a bad priest equals a good priest's in principal power, but can be less good in secondary effects.",
+      "The Mass represents Christ's passion in respect of its effects on us.",
+      "Heresy is a species of unbelief that requires pertinacity.",
+      "Heresy is the greatest sin by its root in the affection, not by what is in the intellect."
+    ],
+    "concepts": [
+      "power of consecrating",
+      "sacramental character",
+      "value of the Mass",
+      "representation of the passion",
+      "heresy",
+      "pertinacity"
+    ],
+    "_metadata": {
+      "level": "book",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "kzz7yh-d1e1321"
+      ],
+      "partial": true,
+      "coverage": "1 of 51 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T09:18:19Z",
       "source_commit": "fa575a1dbabe4f4dfbc2c55b8a5b1243ff8469c7"
     }
   }
